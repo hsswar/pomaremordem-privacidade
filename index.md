@@ -3,6 +3,7 @@
 Última atualização: 29 de dezembro de 2026
 
 Esta política explica quais dados são usados quando você joga **Pomar em Ordem**.
+Desenvolvedor: **HSW Games**  
 Contato: **pomaremordem.contato@gmail.com**
 
 ## O que o jogo guarda
